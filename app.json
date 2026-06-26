@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Alypey",
+    "slug": "alypey",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#1677FF"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.pofifhi.alypey"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1677FF"
+      },
+      "package": "com.pofifhi.alypey"
+    },
+    "scheme": "alypey",
+    "owner": "pofifhi"
+  }
+}
